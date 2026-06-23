@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fight Card - ConorFight</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>ConorFight</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="fight-card.html" class="active">Fight Card</a></li>
+                <li><a href="prediction.html">Predictions</a></li>
+                <li><a href="fighters.html">Fighters</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-signup">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="fight-card-header">
+            <h1>Upcoming Fight Cards</h1>
+            <p>Don't miss a single moment of the action. View all confirmed fights and events.</p>
+        </section>
+
+        <section class="event-list">
+            <div class="event-card">
+                <h2>UFC 300: Pereira vs. Hill</h2>
+                <p class="event-date"><i class="fas fa-calendar-alt"></i> April 13, 2024 - T-Mobile Arena, Las Vegas</p>
+                <div class="main-event-fight">
+                    <div class="fighter-details">
+                        <img src="../assets/images/pereira.jpg" alt="Alex Pereira">
+                        <h3>Alex Pereira</h3>
+                        <p>Light Heavyweight Champion</p>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="fighter-details">
+                        <img src="../assets/images/hill.jpg" alt="Jamahal Hill">
+                        <h3>Jamahal Hill</h3>
+                        <p>Former Light Heavyweight Champion</p>
+                    </div>
+                </div>
+                <div class="undercard">
+                    <h3>Undercard Fights</h3>
+                    <ul>
+                        <li>Justin Gaethje vs. Max Holloway (BMF Title)</li>
+                        <li>Charles Oliveira vs. Arman Tsarukyan</li>
+                        <li>Bo Nickal vs. Cody Brundage</li>
+                    </ul>
+                </div>
+                <button class="btn btn-primary">Get Tickets</button>
+            </div>
+
+            <div class="event-card">
+                <h2>UFC 301: Pantoja vs. Erceg</h2>
+                <p class="event-date"><i class="fas fa-calendar-alt"></i> May 4, 2024 - Farmasi Arena, Rio de Janeiro</p>
+                <div class="main-event-fight">
+                    <div class="fighter-details">
+                        <img src="../assets/images/pantoja.jpg" alt="Alexandre Pantoja">
+                        <h3>Alexandre Pantoja</h3>
+                        <p>Flyweight Champion</p>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="fighter-details">
+                        <img src="../assets/images/erceg.jpg" alt="Steve Erceg">
+                        <h3>Steve Erceg</h3>
+                        <p>Flyweight Contender</p>
+                    </div>
+                </div>
+                <div class="undercard">
+                    <h3>Undercard Fights</h3>
+                    <ul>
+                        <li>Jose Aldo vs. Jonathan Martinez</li>
+                        <li>Anthony Smith vs. Vitor Petrino</li>
+                    </ul>
+                </div>
+                <button class="btn btn-primary">Get Tickets</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 ConorFight Platform. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+</body>
+</html>

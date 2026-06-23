@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fight Predictions - ConorFight</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>ConorFight</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="fight-card.html">Fight Card</a></li>
+                <li><a href="prediction.html" class="active">Predictions</a></li>
+                <li><a href="fighters.html">Fighters</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-signup">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="prediction-header">
+            <h1>UFC Fight Predictions</h1>
+            <p>Share your picks and see what others are predicting for upcoming bouts!</p>
+        </section>
+
+        <section class="upcoming-predictions">
+            <h2>Next Big Fight: McGregor vs. Chandler</h2>
+            <div class="prediction-fight-card">
+                <div class="fighters">
+                    <div class="fighter-predict">
+                        <img src="../assets/images/fighter1.jpg" alt="Conor McGregor">
+                        <h3>Conor McGregor</h3>
+                    </div>
+                    <div class="vs">VS</div>
+                    <div class="fighter-predict">
+                        <img src="../assets/images/fighter2.jpg" alt="Michael Chandler">
+                        <h3>Michael Chandler</h3>
+                    </div>
+                </div>
+                <div class="prediction-options">
+                    <p>Who do you think will win?</p>
+                    <button class="btn btn-fighter-pick">Pick McGregor</button>
+                    <button class="btn btn-fighter-pick">Pick Chandler</button>
+                </div>
+                <div class="prediction-results">
+                    <p>Current Community Predictions:</p>
+                    <div class="progress-bar">
+                        <div class="mcgregor-progress" style="width: 65%;">65%</div>
+                        <div class="chandler-progress" style="width: 35%;">35%</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="all-predictions">
+            <h2>All Active Predictions</h2>
+            <div class="prediction-grid">
+                <div class="prediction-card">
+                    <h4>Lightweight Title Bout</h4>
+                    <p>Islam Makhachev vs. Dustin Poirier</p>
+                    <div class="prediction-stats">
+                        <span>Makhachev: 70%</span>
+                        <span>Poirier: 30%</span>
+                    </div>
+                    <button class="btn btn-secondary">Make a Prediction</button>
+                </div>
+                <div class="prediction-card">
+                    <h4>Bantamweight Clash</h4>
+                    <p>Sean O'Malley vs. Merab Dvalishvili</p>
+                    <div class="prediction-stats">
+                        <span>O'Malley: 55%</span>
+                        <span>Dvalishvili: 45%</span>
+                    </div>
+                    <button class="btn btn-secondary">Make a Prediction</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 ConorFight Platform. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/api.js"></script>
+</body>
+</html>

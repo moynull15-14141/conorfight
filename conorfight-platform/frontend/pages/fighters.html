@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UFC Fighters - ConorFight</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h1>ConorFight</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="fight-card.html">Fight Card</a></li>
+                <li><a href="prediction.html">Predictions</a></li>
+                <li><a href="fighters.html" class="active">Fighters</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <button class="btn btn-login">Login</button>
+                <button class="btn btn-signup">Sign Up</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="fighters-header">
+            <h1>Explore UFC Fighters</h1>
+            <p>Browse profiles, stats, and fight history of your favorite MMA athletes.</p>
+        </section>
+
+        <section class="fighter-search">
+            <input type="text" id="fighter-search-input" placeholder="Search fighters...">
+            <button class="btn btn-primary">Search</button>
+        </section>
+
+        <section class="fighter-list">
+            <div class="fighter-grid">
+                <div class="fighter-card">
+                    <img src="../assets/images/mcgregor_profile.jpg" alt="Conor McGregor">
+                    <h3>Conor McGregor</h3>
+                    <p>Weight Class: Lightweight</p>
+                    <p>Record: 22-6-0</p>
+                    <a href="#" class="btn btn-sm">View Profile</a>
+                </div>
+                <div class="fighter-card">
+                    <img src="../assets/images/jones_profile.jpg" alt="Jon Jones">
+                    <h3>Jon Jones</h3>
+                    <p>Weight Class: Heavyweight</p>
+                    <p>Record: 27-1-0 (1 NC)</p>
+                    <a href="#" class="btn btn-sm">View Profile</a>
+                </div>
+                <div class="fighter-card">
+                    <img src="../assets/images/nurmagomedov_profile.jpg" alt="Khabib Nurmagomedov">
+                    <h3>Khabib Nurmagomedov</h3>
+                    <p>Weight Class: Lightweight</p>
+                    <p>Record: 29-0-0</p>
+                    <a href="#" class="btn btn-sm">View Profile</a>
+                </div>
+                <div class="fighter-card">
+                    <img src="../assets/images/pena_profile.jpg" alt="Julianna Peña">
+                    <h3>Julianna Peña</h3>
+                    <p>Weight Class: Bantamweight</p>
+                    <p>Record: 11-5-0</p>
+                    <a href="#" class="btn btn-sm">View Profile</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 ConorFight Platform. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/fighters.js"></script>
+</body>
+</html>
